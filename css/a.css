@@ -36,6 +36,7 @@
 @media (min-width: 900px) { :root { --cat-h: 58px; --pp-n: 46px; --co-h: 48px; --dn-h: 50px; --hdr-h: 76px; } }
 
 ::selection { background: var(--rose-soft); color: var(--navy); }
+body { font-variant-numeric: lining-nums; }
 
 /* ---------- Typography helpers ---------- */
 .a-script { font-family: var(--f-script); font-weight: 400; font-size: 29px; line-height: 1.05; color: var(--rose); letter-spacing: 0; }
