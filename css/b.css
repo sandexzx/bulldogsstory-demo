@@ -25,7 +25,7 @@
   --sale: var(--berry); --sale-soft: var(--berry-soft); --ok: #1E7A50; --ok-soft: #E5F3EB;
   --surface: var(--grey); --lad-bg: var(--berry-soft); --lad-track: #EDCFDD;
   --chip-on-bg: var(--navy-ink); --chip-on-ink: #fff; --cnt-bg: var(--berry);
-  --dog-fill: #E3DCD1; --dog-ear: #E6A6BF; --dog-ink: var(--navy-ink); --dog-back: var(--berry); --dog-chest: #2C7C88;
+  --dog-fill: #E6DDD0; --dog-shade: #CDC1B0; --dog-belly: #F5F0E9; --dog-ear: #E6A6BF; --dog-col: #C78C4E; --dog-ink: var(--navy-ink); --dog-back: var(--berry); --dog-chest: #2C7C88;
   --fres-bg: var(--grey); --fres-size: var(--berry);
   --hdr-h: 60px; --cta-bg: rgba(255, 255, 255, .94);
   --cat-h: 25px; --pp-n: 22px; --pp-ch: 19px; --co-h: 23px; --dn-h: 24px;
@@ -165,7 +165,7 @@
 
 /* ---------- Size finder (navy block) ---------- */
 .b-fit {
-  --dog-fill: #E9E3D9; --dog-ear: #EBA6C1; --dog-back: var(--berry-light); --dog-chest: #8FD3DC;
+  --dog-fill: #EBE4DA; --dog-shade: #CEC5B8; --dog-belly: #FAF7F2; --dog-ear: #EBA6C1; --dog-col: #E3A864; --dog-sh: #000; --dog-sh-op: .28; --dog-back: var(--berry-light); --dog-chest: #8FD3DC;
   padding: 20px 18px; border-radius: 22px; background: var(--navy); color: #fff;
   background-image: radial-gradient(circle at 100% 0%, rgba(245, 168, 200, .22), transparent 45%), radial-gradient(circle at 0% 100%, rgba(143, 211, 220, .14), transparent 40%);
 }

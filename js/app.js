@@ -139,13 +139,32 @@
       <p class="fres__g">В изделии ${r.s}: спинка ${r.g.back} см · грудь ${r.g.chest} см · шея ${r.g.neck} см</p>
       ${cta}</div>`;
   }
-  const dogSvg = () => `<svg class="dog" viewBox="0 0 240 150" aria-hidden="true">
-    <g class="dog__b"><path d="M66 62C84 48 140 46 168 52c18 4 26 18 22 34-2 10-10 14-20 12-20-3-38-2-52 4-14 8-36 8-46-2-10-10-14-28-6-38z"/><ellipse cx="192" cy="60" rx="6" ry="4.5" transform="rotate(-35 192 60)"/><path d="M74 96c-2 14-2 24 2 32h16c0-10 2-20 4-28zM100 100c0 12 0 20 2 28h14c0-10 0-18-2-28zM160 90c-2 14 0 28 2 38h14c2-12 4-24 6-38zM176 86c2 14 4 30 6 42h12c0-14-2-30-6-44z"/><ellipse cx="83" cy="128" rx="11" ry="4.5"/><ellipse cx="108" cy="128" rx="9.5" ry="4.5"/><ellipse cx="168" cy="128" rx="10" ry="4.5"/><ellipse cx="187" cy="128" rx="9" ry="4.5"/><path d="M26 50c2-14 18-20 32-20 16 0 30 10 30 28s-10 30-28 30c-14 0-26-4-32-12-6-6-4-18-2-26z"/><path d="M30 56c-8 0-13 6-12 13 1 7 8 11 16 10zM30 42c-8-12-8-26 0-30 10-2 18 12 18 22zM60 32c2-12 10-22 20-20 8 4 6 20 0 30z"/></g>
-    <g class="dog__e"><path d="M32 38c-4-8-4-18 0-21 6 0 10 9 11 16zM66 33c2-9 7-16 13-15 3 4 2 13-1 19z"/></g>
-    <circle class="dog__i" cx="40" cy="54" r="2.8"/><ellipse class="dog__i" cx="19.5" cy="64" rx="3.2" ry="2.5"/><path class="dog__m" d="M22 72c4 4 8 4 12 1"/>
-    <g class="dog__back"><path d="M84 42c28-8 68-6 102 4" stroke-dasharray="4 4"/><path d="M84 36v12M186 40v12"/></g>
-    <ellipse class="dog__chest" cx="98" cy="78" rx="10" ry="32" stroke-dasharray="4 4"/>
-    <text class="dog__tb" x="135" y="28" text-anchor="middle">спинка</text><text class="dog__tc" x="98" y="147" text-anchor="middle">грудь</text></svg>`;
+  const dogSvg = () => `<svg class="dog" viewBox="0 0 250 165" aria-hidden="true">
+    <ellipse class="dog__sh" cx="128" cy="138" rx="66" ry="5.5"/>
+    <path class="dog__sd" d="M44 43C36 27 36 12 45 10c9-2 16 11 17 25z"/>
+    <path class="dog__e" d="M45 39C40 28 40 16 46 15c5-1 10 9 11 19z" opacity=".7"/>
+    <path class="dog__sd" d="M99 95c-1 14 0 27 2 37h12c1-10 1-23 0-37zM159 92c-2 12 0 27 3 40h12c1-12 2-26 3-40z"/>
+    <ellipse class="dog__sd" cx="105" cy="133" rx="8.5" ry="3.8"/><ellipse class="dog__sd" cx="166" cy="133" rx="8.5" ry="3.8"/>
+    <path class="dog__sd dog__tail" d="M188 65c6-4 12-1 11 5-1 5-6 6-12 4z"/>
+    <path class="dog__b" d="M74 63C88 54 116 52 148 54c20 1 35 3 42 13 6 9 5 23-2 33-6 8-14 10-24 7-14-4-25-4-37 2-12 6-29 8-42 1-11-6-17-19-15-32 1-6 2-11 4-15z"/>
+    <path class="dog__bl" d="M71 80c0 12 4 21 10 26 2-8 2-17 2-26-4-2-8-2-12 0z"/>
+    <path class="dog__b" d="M80 86c-3 16-3 32 0 47h15c1-14 3-28 4-44zM164 76c14 1 25 8 27 21 1 11-1 23-1 36h-14c0-11 2-22 0-32-1-6-5-10-12-12z"/>
+    <ellipse class="dog__b" cx="86.5" cy="134" rx="10" ry="4.3"/><ellipse class="dog__b" cx="182" cy="134" rx="9.5" ry="4.3"/>
+    <path class="dog__ln" d="M98 90c-1 8-2 16-2.5 23M165 82c7 4 11 11 11.5 20M81 135v-3M85 136v-3M177 135v-3M181 136v-3"/>
+    <path class="dog__chest-bg" d="M123 53A10 29 0 0 0 123 111"/>
+    <path class="dog__b" d="M47 41c7-9 20-10 31-4 10 5 14 16 12 28-2 12-11 20-24 21-10 1-19-2-26-7-6-5-7-12-5-19 1-4 4-6 8-7 1-4 2-8 4-12z"/>
+    <path class="dog__b" d="M44 54c-6 0-11 4.5-11 11.5 0 7.5 5.5 13 14 13 7 0 12-3 15-7.5l-4-16z"/>
+    <path class="dog__mk" d="M45 54c-6 0-12 4.5-12 11.5 0 7 5.5 12 13 12 6 0 10.5-2 12.5-5.5-4-3-7-9-8-17z"/>
+    <path class="dog__col" d="M90 56c-6 10-14 20-24 27"/><circle class="dog__tag" cx="64" cy="86" r="3.4"/><circle class="dog__gl" cx="63" cy="85" r=".9" opacity=".7"/>
+    <path class="dog__b" d="M60 42c2-15 10-30 20-29 10 1 11 16 5 31-3 7-9 11-16 10z"/>
+    <path class="dog__e" d="M65 42c2-11 8-22 14-21 5 1 6 12 2 22-2 5-6 8-11 7z"/>
+    <path class="dog__ln" d="M62 49c4 2.5 9.5 2.5 13 0M47 47c3-2 7-2 9 0M52 64c2 2.5 2 6 0 8"/>
+    <circle class="dog__i" cx="51" cy="54" r="3.6"/><circle class="dog__gl" cx="49.8" cy="52.7" r="1.2"/>
+    <path class="dog__i" d="M33 59c0-2.4 2.2-3.8 4.8-3.4 2.1.3 3.2 2 2.8 3.9-.4 2.1-2.5 3.3-4.8 3-1.9-.3-2.8-1.6-2.8-3.5z"/>
+    <path class="dog__m" d="M36 69c3.5 3.8 9.2 4.2 13.5 1"/>
+    <g class="dog__back"><path class="dog__back-line" d="M94 45c29-9 64-8 94 4" stroke-dasharray="4 4"/><path d="M94 39v12M188 43v12"/><circle class="dog__back-dot" cx="94" cy="45" r="2.2"/><circle class="dog__back-dot" cx="188" cy="49" r="2.2"/></g>
+    <g class="dog__chest"><path class="dog__chest-fg" d="M123 53A10 29 0 0 1 123 111"/><circle class="dog__chest-dot" cx="123" cy="53" r="2"/><circle class="dog__chest-dot" cx="123" cy="111" r="2"/></g>
+    <text class="dog__tb" x="141" y="28" text-anchor="middle">спинка</text><text class="dog__tc" x="123" y="156" text-anchor="middle">грудь</text></svg>`;
   function finderForm(pid = '', cls = '') {
     const m = S.measure || {};
     return `<form class="finder ${cls}" data-form="finder" data-id="${pid}" novalidate>

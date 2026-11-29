@@ -28,7 +28,7 @@
   --sale: var(--berry); --sale-soft: #F7E3EA; --ok: #3C7A6A; --ok-soft: #E0EEE8;
   --surface: var(--cream); --lad-bg: var(--rose-wash); --lad-track: #EBD2CE;
   --chip-on-bg: var(--navy); --chip-on-ink: var(--paper); --cnt-bg: var(--berry);
-  --dog-fill: #E7D3BC; --dog-ear: #E2A9B5; --dog-ink: var(--navy); --dog-back: var(--berry); --dog-chest: var(--mint-deep);
+  --dog-fill: #E8D2B8; --dog-shade: #D0B493; --dog-belly: #F6ECDE; --dog-ear: #E4A6B4; --dog-col: #C78C4E; --dog-ink: var(--navy); --dog-back: var(--berry); --dog-chest: var(--mint-deep);
   --fres-bg: var(--rose-wash); --fres-size: var(--berry);
   --hdr-h: 64px; --cta-bg: rgba(255, 250, 243, .93);
   --cat-h: 44px; --pp-n: 38px; --pp-ch: 34px; --co-h: 38px; --dn-h: 40px;

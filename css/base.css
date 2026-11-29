@@ -407,17 +407,40 @@ select.inp { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.
 .finder { display: grid; gap: 14px; }
 .finder__how { display: grid; gap: 12px; }
 .dog { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; overflow: visible; }
+.dog__sh { fill: var(--dog-sh, var(--dog-ink)); opacity: var(--dog-sh-op, .09); }
 .dog__b { fill: var(--dog-fill); }
+.dog__sd { fill: var(--dog-shade, var(--dog-fill)); }
+.dog__bl { fill: var(--dog-belly, #fff); opacity: .78; }
 .dog__e { fill: var(--dog-ear); }
+.dog__mk { fill: var(--dog-ink); opacity: .1; }
+.dog__ln { fill: none; stroke: var(--dog-ink); stroke-width: 1.25; stroke-linecap: round; opacity: .2; }
 .dog__i { fill: var(--dog-ink); }
-.dog__m { fill: none; stroke: var(--dog-ink); stroke-width: 1.3; stroke-linecap: round; }
-.dog__back { fill: none; stroke: var(--dog-back); stroke-width: 1.7; stroke-linecap: round; }
-.dog__chest { fill: none; stroke: var(--dog-chest); stroke-width: 1.7; }
-.dog__back path:first-child, .dog__chest { animation: tape 1.4s linear infinite; }
+.dog__gl { fill: #fff; }
+.dog__m { fill: none; stroke: var(--dog-ink); stroke-width: 1.35; stroke-linecap: round; }
+.dog__col { fill: none; stroke: var(--dog-col, #C78C4E); stroke-width: 4.2; stroke-linecap: round; }
+.dog__tag { fill: var(--dog-col, #C78C4E); }
+.dog__tail { transform-box: fill-box; transform-origin: 0% 60%; animation: wag 3.8s ease-in-out infinite; }
+@keyframes wag { 0%, 72%, 100% { transform: rotate(0deg); } 78% { transform: rotate(9deg); } 84% { transform: rotate(-6deg); } 90% { transform: rotate(7deg); } 95% { transform: rotate(-3deg); } }
+.dog__back { fill: none; stroke: var(--dog-back); stroke-width: 1.9; stroke-linecap: round; transition: opacity .25s; }
+.dog__back-dot { fill: var(--dog-back); stroke: none; }
+.dog__chest { transition: opacity .25s; }
+.dog__chest-bg { fill: none; stroke: var(--dog-chest); stroke-width: 1.6; stroke-dasharray: 3 4; opacity: .34; transition: opacity .25s; }
+.dog__chest-fg { fill: none; stroke: var(--dog-chest); stroke-width: 2.1; stroke-linecap: round; stroke-dasharray: 4 4; }
+.dog__chest-dot { fill: var(--dog-chest); stroke: none; }
+.dog__back-line, .dog__chest-fg { animation: tape 1.4s linear infinite; }
+.dog__chest-bg { animation: tape-rev 1.4s linear infinite; }
 @keyframes tape { to { stroke-dashoffset: -16; } }
-.dog text { font: 600 11.5px var(--f-ui); letter-spacing: .02em; }
+@keyframes tape-rev { to { stroke-dashoffset: 14; } }
+.dog text { font: 600 12px var(--f-ui); letter-spacing: .02em; transition: opacity .25s; }
 .dog__tb { fill: var(--dog-back); }
 .dog__tc { fill: var(--dog-chest); }
+.finder:has(input[name="back"]:focus) .dog__chest,
+.finder:has(input[name="back"]:focus) .dog__chest-bg,
+.finder:has(input[name="back"]:focus) .dog__tc { opacity: .22; }
+.finder:has(input[name="back"]:focus) .dog__back-line { stroke-width: 2.5; }
+.finder:has(input[name="chest"]:focus) .dog__back,
+.finder:has(input[name="chest"]:focus) .dog__tb { opacity: .22; }
+.finder:has(input[name="chest"]:focus) .dog__chest-fg { stroke-width: 2.6; }
 .finder__steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 13.5px; line-height: 1.45; color: var(--muted); counter-reset: st; }
 .finder__steps li { display: grid; grid-template-columns: 20px 1fr; gap: 10px; align-items: start; counter-increment: st; }
 .finder__steps li::before { content: counter(st); width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 700; background: var(--chip-bg); color: var(--ink); }
