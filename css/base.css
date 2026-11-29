@@ -419,7 +419,7 @@ select.inp { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.
 .dog__tb { fill: var(--dog-back); }
 .dog__tc { fill: var(--dog-chest); }
 .finder__steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 13.5px; line-height: 1.45; color: var(--muted); counter-reset: st; }
-.finder__steps li { display: grid; grid-template-columns: 20px 1fr; gap: 10px; counter-increment: st; }
+.finder__steps li { display: grid; grid-template-columns: 20px 1fr; gap: 10px; align-items: start; counter-increment: st; }
 .finder__steps li::before { content: counter(st); width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 700; background: var(--chip-bg); color: var(--ink); }
 .t-back { color: var(--dog-back); }
 .t-chest { color: var(--dog-chest); }

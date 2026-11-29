@@ -151,8 +151,8 @@
     return `<form class="finder ${cls}" data-form="finder" data-id="${pid}" novalidate>
       <div class="finder__how">${dogSvg()}
         <ol class="finder__steps">
-          <li><b class="t-back">Спинка</b> — от основания шеи (где ошейник) до основания хвоста</li>
-          <li><b class="t-chest">Грудь</b> — обхват по самой широкой части, сразу за передними лапами</li></ol></div>
+          <li><span><b class="t-back">Спинка</b> — от основания шеи (где ошейник) до основания хвоста</span></li>
+          <li><span><b class="t-chest">Грудь</b> — обхват по самой широкой части, сразу за передними лапами</span></li></ol></div>
       <div class="inp-row">
         <label class="field"><span>Спинка</span><div class="unit"><input class="inp" name="back" inputmode="decimal" autocomplete="off" placeholder="например, 36" value="${m.back || ''}"></div></label>
         <label class="field"><span>Грудь</span><div class="unit"><input class="inp" name="chest" inputmode="decimal" autocomplete="off" placeholder="например, 60" value="${m.chest || ''}"></div></label>
